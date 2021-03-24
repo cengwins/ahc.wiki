@@ -9,11 +9,12 @@
 - [ ] Describe the code
 - [ ] Present benchmark results, discussion
 - [ ] Conclusion
+- [ ] References
 
 
-### Introduction
+### Introduction and Background
 
-:+1:
+:+1: Do not forget to cite.
 
 ### Algorithm
 
@@ -42,5 +43,16 @@ If possible, provide a figure that explains the algorithm and provide a clear de
 Describe the message, bit, time, and space complexity if adequate 
 
 This is the algorithm...
+
+### Code
+
+If something significant is coded, please indicate them and present them clearly. 
+
+### Experimentation, Results, Discussions
+
+### Conclusions
+
+### References
+
 
 ## Lai Yang Algorithm
