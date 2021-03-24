@@ -8,7 +8,7 @@
 - [ ] Discuss complexity
 - [ ] Describe the code
 - [ ] Present benchmark results, discussion
-- [ ] Conclusion
+- [ ] Conclusion
 
 
 ### Introduction
