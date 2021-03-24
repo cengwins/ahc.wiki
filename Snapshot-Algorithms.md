@@ -2,7 +2,18 @@
 
 ## Chandy-Lamport Algorithm
 
+- [ ] Write the introduction
+- [ ] Present the algorithm 
+- [ ] Describe the algorithm and illustrate
+- [ ] Discuss complexity
+- [ ] Describe the code
+- [ ] Present benchmark results, discussion
+- [ ] Conclusion
+
+
 ### Introduction
+
+:+1:
 
 ### Algorithm
 
