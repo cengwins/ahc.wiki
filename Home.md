@@ -4,6 +4,7 @@
 ## Ad Hoc Computing Model
 
 
+
 ```python
 // Euclid's algorithm for greatest common divisor
 int euclidAlgorithm (int A, int B){
