@@ -3,8 +3,8 @@
 
 ## Ad Hoc Computing Model
 
-<syntaxhighlight lang="python">
-```
+
+```python
 // Euclid's algorithm for greatest common divisor
 int euclidAlgorithm (int A, int B){
      A=abs(A);
@@ -17,5 +17,4 @@ int euclidAlgorithm (int A, int B){
 }
 ```
 
-</syntaxhighlight>
 
