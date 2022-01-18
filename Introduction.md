@@ -108,4 +108,4 @@ challenges for years.
 
 ## Overview of the Library
 
-![Figure](https://github.com/cengwins/ahc/blob/master/IDEA.png)
+![Figure](https://github.com/cengwins/ahc/blob/master/figures/IDEA.png)
