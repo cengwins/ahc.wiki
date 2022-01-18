@@ -73,20 +73,18 @@ ad-hoc networks are summarized in Table
 [1.1](#tab:diff){reference-type="ref" reference="tab:diff"}.
 
 ::: {#tab:diff}
-
-  **Cellular networks**              **Ad-hoc networks**
-  ---------------------------------- -------------------------------------
-  Fixed infrastructure               | Infrastructureless | 
-  Single-hop links                   | Multi-hop links |
-  Guaranteed bandwidth               Shared radio channel
-  Centralized routing                Distributed routing
-  Reliable connection                Frequent de-linking under mobility
-  High cost and time of deployment   Quick and cost-effective deployment
-  Spatial frequency reuse            Dynamic frequency reuse
-  Easy synchronization               Bandwidth-required synchronization
-  High cost of network maintenance   Self-organized networks
-  Scenario-specific architecture     Adaptable architecture
-
+  | **Cellular networks**            |   **Ad-hoc networks** |
+  |----------------------------------| -------------------------------------|
+  |Fixed infrastructure               | Infrastructureless | 
+  |Single-hop links                   | Multi-hop links |
+  |Guaranteed bandwidth               |Shared radio channel |
+  |Centralized routing                |Distributed routing |
+  |Reliable connection                |Frequent de-linking under mobility |
+  |High cost and time of deployment   |Quick and cost-effective deployment|
+  |Spatial frequency reuse            |Dynamic frequency reuse|
+  |Easy synchronization               |Bandwidth-required synchronization|
+  |High cost of network maintenance   |Self-organized networks|
+  |Scenario-specific architecture     |Adaptable architecture|
   : Differences between cellular and ad-hoc networks [@murthy2004ad].
 
 :::
