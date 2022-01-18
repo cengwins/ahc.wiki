@@ -73,6 +73,7 @@ ad-hoc networks are summarized in Table
 [1.1](#tab:diff){reference-type="ref" reference="tab:diff"}.
 
 ::: {#tab:diff}
+
   **Cellular networks**              **Ad-hoc networks**
   ---------------------------------- -------------------------------------
   Fixed infrastructure               Infrastructureless
