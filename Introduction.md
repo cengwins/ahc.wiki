@@ -47,22 +47,6 @@ The word \"ad hoc\" means \"not regular or planned, but happening only
 when necessary\" in the Cambridge dictionary.
 :::
 
-::: exercise
-This is a small example.
-:::
-
-::: exercise
-This is a small example.
-:::
-
-::: exercise
-This is a small example.
-:::
-
-::: exercise
-This is a small example.
-:::
-
 The word \"ad hoc\" means \"not regular or planned, but happening only
 when necessary\" in the Cambridge dictionary. We will follow this course
 of definition in this book. An ad hoc network is a networked system that
@@ -122,7 +106,5 @@ not easy to handle in the absence of the centralized control mechanisms.
 A number of techniques and protocols has been proposed to overcome those
 challenges for years.
 
-## Overview of the Book
+## Overview of the Library
 
-![The idea behind the book.](intro/figures/IDEA.pdf){#fig:intro:outline
-width="\\textwidth"}
