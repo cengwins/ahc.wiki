@@ -88,6 +88,7 @@ ad-hoc networks are summarized in Table
   Scenario-specific architecture     Adaptable architecture
 
   : Differences between cellular and ad-hoc networks [@murthy2004ad].
+  
 :::
 
 Ad-hoc networks are significantly used in the emergency, disaster and
