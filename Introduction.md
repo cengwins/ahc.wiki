@@ -75,8 +75,8 @@ ad-hoc networks are summarized in Table
 ::: {#tab:diff}
   | **Cellular networks**            |   **Ad-hoc networks** |
   |----------------------------------| -------------------------------------|
-  |Fixed infrastructure               | Infrastructureless | 
-  |Single-hop links                   | Multi-hop links |
+  |Fixed infrastructure               |Infrastructureless | 
+  |Single-hop links                   |Multi-hop links |
   |Guaranteed bandwidth               |Shared radio channel |
   |Centralized routing                |Distributed routing |
   |Reliable connection                |Frequent de-linking under mobility |
