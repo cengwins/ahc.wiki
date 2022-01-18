@@ -76,8 +76,8 @@ ad-hoc networks are summarized in Table
 
   **Cellular networks**              **Ad-hoc networks**
   ---------------------------------- -------------------------------------
-  Fixed infrastructure               Infrastructureless
-  Single-hop links                   Multi-hop links
+  Fixed infrastructure               | Infrastructureless | 
+  Single-hop links                   | Multi-hop links |
   Guaranteed bandwidth               Shared radio channel
   Centralized routing                Distributed routing
   Reliable connection                Frequent de-linking under mobility
@@ -88,7 +88,7 @@ ad-hoc networks are summarized in Table
   Scenario-specific architecture     Adaptable architecture
 
   : Differences between cellular and ad-hoc networks [@murthy2004ad].
-  
+
 :::
 
 Ad-hoc networks are significantly used in the emergency, disaster and
