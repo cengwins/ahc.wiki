@@ -85,8 +85,8 @@ ad-hoc networks are summarized in Table
   |Easy synchronization               |Bandwidth-required synchronization|
   |High cost of network maintenance   |Self-organized networks|
   |Scenario-specific architecture     |Adaptable architecture|
-  : Differences between cellular and ad-hoc networks [@murthy2004ad].
 
+  : Differences between cellular and ad-hoc networks [@murthy2004ad].
 :::
 
 Ad-hoc networks are significantly used in the emergency, disaster and
