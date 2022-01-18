@@ -1,1 +1,1 @@
-[AdHocComputingSoftwareModel][AdHocComputingSoftwareModel.md]
+[AdHocComputingSoftwareModel](AdHocComputingSoftwareModel.md)
