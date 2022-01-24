@@ -65,7 +65,7 @@ Below you can find the plot of the internal system. If necessary Trent
 can also be connected to Bob but since the protocol does not require
 such connection I left it as it is.
 
-![Topology Graph](topo.png){#fig:topo width="450px"}
+![Topology Graph](https://github.com/cengwins/ahc/blob/master/docs/figures/symmetrickeyexchangetopo.png){#fig:topo width="450px"}
 
 ## Trent
 
