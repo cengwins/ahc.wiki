@@ -164,10 +164,10 @@ reference="fig:sendIncrementalUpdate"} the function which sends the Full
 Dump Update messages is shown
 
 ![Send Full Dump
-Update](figures/send_full_dump_update.png){#fig:sendFullDumpUpdate}
+Update](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/send_full_dump_update.png){#fig:sendFullDumpUpdate}
 
 ![Send Incremental
-Update](figures/send_incremental_update.png){#fig:sendIncrementalUpdate}
+Update](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/send_incremental_update.png){#fig:sendIncrementalUpdate}
 
 ### Processing Update Messages
 
@@ -179,7 +179,7 @@ messages received from the lower layer. This function overrides the
 function defined in super class.
 
 ![On Message From
-Bottom](figures/message_from_bottom.png){#fig:onMessageFromBottom}
+Bottom](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/message_from_bottom.png){#fig:onMessageFromBottom}
 
 **Full Dump Update Message:** The method processes the Full Dump Update
 messages, divides incoming routing table into entries (rows), and
@@ -196,7 +196,7 @@ reference="fig:processFullDumpUpdate"} the function processes the Full
 Dump Update messages is shown.
 
 ![Process Full Dump
-Update](figures/process_full_dump_update.png){#fig:processFullDumpUpdate}
+Update](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/process_full_dump_update.png){#fig:processFullDumpUpdate}
 
 **Incremental Update Message:** Since Incremental Update messages
 contain single entry, this single entry will be processed. After
@@ -207,7 +207,7 @@ reference="fig:processIncrementalUpdate"} the function processes the
 Incremental Update messages is shown.
 
 ![Process Incremental
-Update](figures/process_incremental_update.png){#fig:processIncrementalUpdate}
+Update](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/process_incremental_update.png){#fig:processIncrementalUpdate}
 
 The scheduling process introduces certain complicated aspects to the
 design. What if a Full Dump Update is required after an Incremental
@@ -248,7 +248,7 @@ reference="fig:processSingleEntry"} the function processes the single
 entry in the routing table is shown.
 
 ![Process Single Entry in the Routing
-Table](figures/process_single_entry.png){#fig:processSingleEntry}
+Table](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/process_single_entry.png){#fig:processSingleEntry}
 
 # Results and Discussion
 
@@ -280,7 +280,7 @@ layer. At this layer, a component is created to send and receive data
 packets. The bottom of this component is connected to the upper
 connector of the DsdvService component.
 
-![AdHocNode Class](figures/AdHocNode.png){#fig:adhocNode}
+![AdHocNode Class](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/AdHocNode.png){#fig:adhocNode}
 
 The described ad-hoc node model is used to create a topology in order to
 simulate an ad-hoc node network. Firstly, small network topologies
@@ -311,12 +311,12 @@ reference="fig:routingTableNode3"} the routing tables of the Node1 and
 Node3 is shown, respectively
 
 ![Ex1: Network
-Topology](figures/Network Topology Ex1.png){#fig:simpleNetworkTopo}
+Topology](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Network Topology Ex1.png){#fig:simpleNetworkTopo}
 
-![image](figures/The Routing Table of Node1 Ex1.png){width=".93\\linewidth"}
+![image](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/The Routing Table of Node1 Ex1.png){width=".93\\linewidth"}
 []{#fig:routingTableNode1 label="fig:routingTableNode1"}
 
-![image](figures/The Routing Table of Node3 Ex1.png){width="1.03\\linewidth"}
+![image](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/The Routing Table of Node3 Ex1.png){width="1.03\\linewidth"}
 []{#fig:routingTableNode3 label="fig:routingTableNode3"}
 
 Figure [10](#fig:ex2NetworkTopo){reference-type="ref"
@@ -329,12 +329,12 @@ reference="fig:routingTableNode4"} the routing tables of the Node1 and
 Node3 is shown, respectively
 
 ![Ex2:Network
-Topology](figures/Network Topology Ex2.png){#fig:ex2NetworkTopo}
+Topology](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Network Topology Ex2.png){#fig:ex2NetworkTopo}
 
-![image](figures/The Routing Table of Node0 Ex2.png){width=".93\\linewidth"}
+![image](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/The Routing Table of Node0 Ex2.png){width=".93\\linewidth"}
 []{#fig:routingTableNode0 label="fig:routingTableNode0"}
 
-![image](figures/The Routing Table of Node4 Ex2.png){width="1.18\\linewidth"}
+![image](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/The Routing Table of Node4 Ex2.png){width="1.18\\linewidth"}
 []{#fig:routingTableNode4 label="fig:routingTableNode4"}
 
 After the validation, the performance of the protocol is observed with
@@ -355,10 +355,10 @@ can be understood from the figures, high network congestion is observed
 even with the 10 nodes.
 
 ![First Iteration Results with 5 Nodes and 0.5 Connection
-Probability](figures/Performance_1 5 nodes.png){#fig:5_Nodes_0.5_probability}
+Probability](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Performance_1 5 nodes.png){#fig:5_Nodes_0.5_probability}
 
 ![First Iteration Results with 10 Nodes and 0.5 Connection
-Probability](figures/Performance_1 10 nodes.png){#fig:10_Nodes_0.5_probability}
+Probability](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Performance_1 10 nodes.png){#fig:10_Nodes_0.5_probability}
 
 The developers of the protocol foresee these results and offer two
 solutions. The first solution is not broadcasting changes in the
@@ -387,10 +387,10 @@ topology created by 5, 20 and 50 nodes with 0.5 connection probability,
 respectively.
 
 ![Second Iteration Results with 5 Nodes and 0.5 Connection
-Probability](figures/Performance_3 5 nodes.png){#fig:_5_Nodes_0.5_probability}
+Probability](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Performance_3 5 nodes.png){#fig:_5_Nodes_0.5_probability}
 
 ![Second Iteration Results with 20 Nodes and 0.5 Connection
-Probability](figures/Performance_3 20 nodes.png){#fig:20_Nodes_0.5_probability}
+Probability](https://github.com/cengwins/ahc/tree/master/docs/figures/DSDVFigures/Performance_3 20 nodes.png){#fig:20_Nodes_0.5_probability}
 
 ![Second Iteration Results with 50 Nodes and 0.5 Connection
 Probability](figures/Performance_3 50 nodes.png){#fig:50_Nodes_0.5_probability}
