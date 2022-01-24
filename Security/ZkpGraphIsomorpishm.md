@@ -96,7 +96,7 @@ mapping, or in the context of this study a permutation, $m$ from $V_1$
 onto $V_2$ such that ($m$(v), $m$(w)) is an edge in H ,whenever (v,w) is
 an edge in G.
 
-![Graph Isomorphism](isomorphism.png){#fig:my_label}
+![Graph Isomorphism](https://github.com/cengwins/ahc/blob/master/docs/figures/isomorphism.png){#fig:my_label}
 
 The above figure taken from [@IsomorphismFigure] is an example to
 understand the concept clearly in the scope of this report. In this
